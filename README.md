@@ -1,8 +1,8 @@
 # Indonesia in One Line
 
 [![Bounty](https://make.fun/badge/u-rainaaprilia-indonesia-in-one-line-13ce195d.svg)](https://make.fun/bounty/u-rainaaprilia-indonesia-in-one-line-13ce195d)
-[![Rank](https://make.fun/badge/banggipalok-coder/indonesia-one-line/rank.svg)](https://make.fun/bounty/u-rainaaprilia-indonesia-in-one-line-13ce195d)
-[![Reward](https://make.fun/badge/banggipalok-coder/indonesia-one-line/reward.svg)](https://make.fun/bounty/u-rainaaprilia-indonesia-in-one-line-13ce195d)
+[![Rank](https://make.fun/badge/u-rainaaprilia-indonesia-in-one-line-13ce195d/banggipalok-coder/indonesia-one-line/rank.svg)](https://make.fun/bounty/u-rainaaprilia-indonesia-in-one-line-13ce195d)
+[![Reward](https://make.fun/badge/u-rainaaprilia-indonesia-in-one-line-13ce195d/banggipalok-coder/indonesia-one-line/reward.svg)](https://make.fun/bounty/u-rainaaprilia-indonesia-in-one-line-13ce195d)
 
 > Wake above the clouds on a volcano, snorkel a coral garden by noon, follow rendang and clove smoke through a night market, then let gamelan drift past frangipani as new friends insist you stay for one more plate: 17,000 islands, one home.
 
